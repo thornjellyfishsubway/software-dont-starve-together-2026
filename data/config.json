@@ -1,0 +1,16 @@
+{
+  "build": "pyfs-853183",
+  "stack": [
+    "javascript",
+    "bash",
+    "java",
+    "typescript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 886,
+  "rev": "u26x-440f"
+}
