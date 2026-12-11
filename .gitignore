@@ -1,0 +1,8 @@
+# pyfs-853183
+.idea/
+.DS_Store
+node_modules/
+*.tsbuildinfo
+*.out
+*.log
+# 7h63-0b27
